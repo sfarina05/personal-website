@@ -2,7 +2,7 @@
 
 Feel free to reach out or connect with the links below.
 
-__Master students__ interested for a Master thesis/internship can check openings on [CVE Website](https://www.artorg.unibe.ch/research/cve/thesis_projects/index_eng.html) or contact me directly.
+<!-- __Master students__ interested for a Master thesis/internship can check openings on [CVE Website](https://www.artorg.unibe.ch/research/cve/thesis_projects/index_eng.html) or contact me directly.-->
 
 <style>
   .side-by-side {

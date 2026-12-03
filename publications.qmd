@@ -17,43 +17,69 @@
 
 # Preprints
 
-#
+- **Farina, S.**, Greco, L., Barra, G., Boyer, M., Renier, N. & Schmid, F. (2026)
+  _Graph-Based Classification of Penetrating Cortical Arteries and Veins in Whole-Mouse Vasculature Datasets_.
+  *bioRxiv*.
+  [Preprint](https://www.biorxiv.org/content/10.64898/2026.10.15.758745v2.abstract)
+
 - Papavasileiou, P., **Farina, S.**, Koronaki, E., Boudouvis, A., Bordas, S., & Skupin, A. (2024)  
   _Machine Learning-based Predictions of Spatial Metabolic Profiles Demonstrate the Impact of Morphology on Astrocytic Energy Metabolism_.  
   *bioRxiv*.  
-  [Preprint](https://www.biorxiv.org/content/10.1101/2024.09.18.613725v1.abstract) <!-- Replace with actual link -->
+  [Preprint](https://www.biorxiv.org/content/10.1101/2024.09.18.613725v1.abstract)
 
 
 # Conferences
 
-- **Farina, S.**, Cattabiani, A., Shichkova, P., Mandge, D., Isbister, J., Jacquemier, J., & Keller, D.  
-  _Metabolism and Electrophysiology: Investigating the Crosstalk in a Reconstructed Rat Neocortical Circuit_.  
- *CNS*, Natal, Brazil. (2024)
+- **Farina, S.**, Lienhard, G., Boyer, M., Renier, N., Schmid, F.
+  _Topological Morphological Descriptor Enables Artery–Vein Discrimination in Whole-Mouse Vasculature_.
+  *ECMTB*, Graz, Austria. (2026)
 
-- **Farina, S.**, Voorsluijs, A., Bordas, S., & Skupin, A.  
-  _Metabolism and calcium signalling cross-talk in spatially resolved cellular domains_.  
+- **Farina, S.**
+  _Linking Astrocyte Morphology to Metabolic Dysfunction in Alzheimer’s Disease: A Multiscale Modelling Approach_.
+  *ECMTB*, Graz, Austria. (2026)
+
+- **Farina, S.**, Lienhard, G., Boyer, M., Renier, N., Schmid, F.
+  _Topological Classification of Arteries and Veins in Whole-Brain Mouse Vasculature_.
+  *ICBEM*, Barcelona, Spain. (2026)
+
+- **Farina, S.**, Cattabiani, A., Shichkova, P., Mandge, D., Isbister, J., Jacquemier, J., & Keller, D.
+  _Metabolism and Electrophysiology: Investigating the Crosstalk in a Reconstructed Rat Neocortical Circuit_.
+  *CNS*, Natal, Brazil. (2024)
+
+- **Farina, S.**, Voorsluijs, A., Bordas, S., & Skupin, A.
+  _Metabolism and calcium signalling cross-talk in spatially resolved cellular domains_.
   *Mathematical Life Sciences*, Bonn, Germany. (2023)
 
-- **Farina, S.**, Voorsluijs, V., Fixemer, S., Bouvier, D., Claus, S., Bordas, S., & Skupin, A.  
-  _3D modelling of a spatially resolved energy metabolism in physiological astrocytic morphology_.  
+- **Farina, S.**, Voorsluijs, V., Fixemer, S., Bouvier, D., Claus, S., Bordas, S., & Skupin, A.
+  _3D modelling of a spatially resolved energy metabolism in physiological astrocytic morphology_.
   *ECMTB*, Heidelberg, Germany. (2022)
 
-- **Farina, S.**, Voorsluijs, V. E., Claus, S., Skupin, A., & Bordas, S.  
-  _A CutFEM method for mechanistic modelling of astrocytic metabolism in 3D physiological morphologies_.  
+- **Farina, S.**, Voorsluijs, V. E., Claus, S., Skupin, A., & Bordas, S.
+  _A CutFEM method for mechanistic modelling of astrocytic metabolism in 3D physiological morphologies_.
   *ECCOMAS*, Oslo, Norway. (2022)
 
-- **Farina, S.**, Claus, S., Hale, J. S., Komin, N., Skupin, A., & Bordas, S.  
-  _A CutFEM method for a spatially resolved energy metabolism model in complex cellular geometries_.  
+- **Farina, S.**, Claus, S., Hale, J. S., Komin, N., Skupin, A., & Bordas, S.
+  _A CutFEM method for a spatially resolved energy metabolism model in complex cellular geometries_.
   *WCCM-ECCOMAS*, Paris, France. (2020)
 
 # Invited Talks
 
+- **Farina, S.**
+  _Online seminar series “Modelling approaches for disease processes”, e:Med project group Modeling of Disease Processes_
+  *Germany* (2026)
 
-- **Farina, S.**  
-  _"Researcher Back to School."_  
+- **Farina, S.**
+  _SCAN Department (Numerical Analysis and Scientific Computing)_
+  *Oslo, Norway* (2026)
+
+- **Farina, S.**
+  _Seminaire du Vendredi, Paris Brain Institute_
+  *Paris, France* (2025)
+
+- **Farina, S.**
+  _“Researcher Back to School.”_
   *European School of Luxembourg I* (2023)
 
-- **Farina, S.**  
-  _"A Mechanistic Multiscale Metabolic Model in Human Astrocytes."_  
+- **Farina, S.**
+  _“A Mechanistic Multiscale Metabolic Model in Human Astrocytes.”_
   *EMIx Workshop, Simula Lab* (2022)
-

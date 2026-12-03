@@ -1,3 +1,22 @@
+### Whole Mouse Brain Vasculature
+
+<div style="display: flex; align-items: center; gap: 20px; max-width: 900px; margin: 0 auto;">
+
+<div style="flex: 1; font-size: 1.2rem; line-height: 1.5;">
+
+Recent years have provided high-quality whole mouse brain microscopy data, from surface vessels down to the capillary level. These datasets are extremely valuable for understanding the vascular architecture and its role in brain function and disease. However, most datasets lack artery and vein labels, which are essential for understanding brain perfusion and metabolic supply. We propose a graph-based approach to classify penetrating arteries and veins in whole mouse brain vasculature datasets. More broadly, our research focuses on developing computational methods to study vascular morphology and its implications for cerebral blood flow and metabolism.
+</div>
+
+<div style="flex: 0 0 300px;">
+<figure style="margin: 0;">
+<img src="Photo/LS1_graph12.PNG" alt="Whole mouse brain vasculature with penetrating arteries and veins labelled" style="width: 100%; height: auto; border-radius: 8px;" />
+<figcaption style="text-align: center; font-size: 0.9em; color: #555; margin-top: 6px;"> Whole mouse brain vasculature with penetrating arteries and veins labelled [Farina et al. 2026]</figcaption>
+</figure>
+</div>
+
+</div>
+
+
 ### Neuronal Activity and Energy Use in the Rat Cortex
 
 <div style="display: flex; align-items: center; gap: 20px; max-width: 900px; margin: 0 auto;">
@@ -5,7 +24,7 @@
 <figure style="margin: 0 0 20px 0;">
 <img src="Photo/Fig1A.PNG" alt="Sofia Farina" style="width: 80%; height: auto; border-radius: 8px;" />
 <figcaption style="text-align: center; font-size: 0.9em; color: #555; margin-top: 6px;">
-      [Farina et al. 2025]
+      Reconstruction of a rat neocortical microcircuit: vasculature, neurons and astrocytes [Farina et al. 2025]
     </figcaption>
   </figure>
 </div>
